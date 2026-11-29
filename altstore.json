@@ -86,6 +86,15 @@
       ],
       "versions": [
         {
+          "version": "1.10.0",
+          "buildVersion": "33",
+          "date": "2026-11-29",
+          "localizedDescription": "Version 1.10.0. See the release notes on GitHub.",
+          "downloadURL": "https://github.com/ZASAonSK/Pinna/releases/download/v1.10.0/Pinna.ipa",
+          "size": 1659812,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.9.4",
           "buildVersion": "32",
           "date": "2026-11-28",
@@ -255,22 +264,13 @@
           "downloadURL": "https://github.com/ZASAonSK/Pinna/releases/download/v1.2.0/Pinna.ipa",
           "size": 849385,
           "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.1.0",
-          "buildVersion": "8",
-          "date": "2026-11-26",
-          "localizedDescription": "Version 1.1.0. See the release notes on GitHub.",
-          "downloadURL": "https://github.com/ZASAonSK/Pinna/releases/download/v1.1.0/Pinna.ipa",
-          "size": 832865,
-          "minOSVersion": "16.0"
         }
       ],
-      "version": "1.9.4",
-      "versionDate": "2026-11-28",
-      "versionDescription": "Version 1.9.4",
-      "downloadURL": "https://github.com/ZASAonSK/Pinna/releases/download/v1.9.4/Pinna.ipa",
-      "size": 1566764,
+      "version": "1.10.0",
+      "versionDate": "2026-11-29",
+      "versionDescription": "Version 1.10.0",
+      "downloadURL": "https://github.com/ZASAonSK/Pinna/releases/download/v1.10.0/Pinna.ipa",
+      "size": 1659812,
       "appPermissions": {
         "entitlements": [],
         "privacy": {
