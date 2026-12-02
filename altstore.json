@@ -86,6 +86,15 @@
       ],
       "versions": [
         {
+          "version": "1.12.0",
+          "buildVersion": "39",
+          "date": "2026-12-02",
+          "localizedDescription": "Version 1.12.0. See the release notes on GitHub.",
+          "downloadURL": "https://github.com/ZASAonSK/Pinna/releases/download/v1.12.0/Pinna.ipa",
+          "size": 1761806,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.11.0",
           "buildVersion": "38",
           "date": "2026-12-01",
@@ -255,22 +264,13 @@
           "downloadURL": "https://github.com/ZASAonSK/Pinna/releases/download/v1.6.1/Pinna.ipa",
           "size": 1406073,
           "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.6.0.1",
-          "buildVersion": "15",
-          "date": "2026-11-26",
-          "localizedDescription": "Version 1.6.0.1. See the release notes on GitHub.",
-          "downloadURL": "https://github.com/ZASAonSK/Pinna/releases/download/v1.6.0.1/Pinna.ipa",
-          "size": 1399197,
-          "minOSVersion": "16.0"
         }
       ],
-      "version": "1.11.0",
-      "versionDate": "2026-12-01",
-      "versionDescription": "Version 1.11.0",
-      "downloadURL": "https://github.com/ZASAonSK/Pinna/releases/download/v1.11.0/Pinna.ipa",
-      "size": 1731567,
+      "version": "1.12.0",
+      "versionDate": "2026-12-02",
+      "versionDescription": "Version 1.12.0",
+      "downloadURL": "https://github.com/ZASAonSK/Pinna/releases/download/v1.12.0/Pinna.ipa",
+      "size": 1761806,
       "appPermissions": {
         "entitlements": [
           "com.apple.security.application-groups"
